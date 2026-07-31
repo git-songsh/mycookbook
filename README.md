@@ -1,0 +1,1 @@
+[![Continuous Integration](https://github.com/git-songsh/mycookbook/actions/workflows/ci.yml/badge.svg)](https://github.com/git-songsh/mycookbook/actions/workflows/ci.yml)
