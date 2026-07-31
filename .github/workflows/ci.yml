@@ -28,5 +28,5 @@ jobs:
       # Runs a set of commands using the runners shell
       - name: Python Lint
         run: |
-          pip install black
+          pip install -r requirements.txt
           black --check --diff *.py
